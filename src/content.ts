@@ -6,8 +6,8 @@ import caseList from '../case-studies/case_studies.json'
 const md = import.meta.glob(['../{projects,research,docs,case-studies,about}/*.md'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 const urls = import.meta.glob(['../{research,case-studies}/*.{pdf,html}', '../assets/{projects,certifications,eca}/*.{png,jpg,jpeg,webp,gif,mp4}', '../assets/ha-ascii-art.mp4'], { query: '?url', import: 'default', eager: true }) as Record<string, string>
 
-export type Project = { file: string; title: string; summary: string; repo: string; demo?: string; stack: string[]; workflow?: string[]; image?: string; featured?: boolean }
-export type Entry = { title: string; description: string; file?: string; href?: string }
+export type Project = { file: string; title: string; summary: string; repo: string; demo?: string; stack: string[]; image?: string;  }
+export type Entry = { title: string; description: string; file?: string; href?: string; kicker?: string }
 export const projects: Project[] = projectList
 export const research: Entry[] = researchList
 export const docs: Entry[] = docList

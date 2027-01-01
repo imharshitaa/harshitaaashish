@@ -1,5 +1,12 @@
 :root {
-  --bg: #170d12; --surface: #221218; --maroon: #5c1a2b; --plum: #2b1732; --ink: #f3ebe2; --muted: #b9a6a4; --rose: #d59aa3; --line: #46292f;
-  --serif: 'Libre Baskerville', Baskerville, Georgia, serif; --sans: 'Instrument Sans', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, monospace;
-  color-scheme: dark;
-}
+      --bg: #211615;
+      --bg-elevated: #2B1D1C;
+      --purple: #8E4A5B;
+      --lavender: #C69AA5;
+      --pink: #B86A78;
+      --text: #F1E8E2;
+      --text-dim: #B9A5A0;
+      --border: rgba(190, 135, 145, 0.19);
+      --border-hover: rgba(190, 135, 145, 0.42);
+      --maroon: #713747;
+    }

@@ -1,3 +1,3 @@
 export default function Footer() {
-  return <footer className="status"><span>rebuild</span><span>React + TypeScript</span><span>Harshitaa Ashish</span></footer>
+  return <footer><div className="container"><p className="footer-text">Built and designed by <span>@imharshitaa</span>. All rights reserved. ©</p></div></footer>
 }

@@ -1,0 +1,49 @@
+[
+  {
+    "title": "AI & LLM Security",
+    "items": [
+      "LLM Security Testing",
+      "AI Agent Security",
+      "Prompt Injection",
+      "MCP Security",
+      "AI Attack Vectors",
+      "AI Security Evaluation"
+    ]
+  },
+  {
+    "title": "Application & Product Security",
+    "items": [
+      "API Security",
+      "Penetration Testing",
+      "Vulnerability Assessment",
+      "API Authorization",
+      "SAST / DAST / SCA",
+      "Threat Modeling"
+    ]
+  },
+  {
+    "title": "Backend & Systems Engineering",
+    "items": [
+      "Go",
+      "Python",
+      "REST APIs",
+      "Authentication & Authorization",
+      "Policy Enforcement",
+      "Detection Pipelines",
+      "Shell Scripting"
+    ]
+  },
+  {
+    "title": "DevSecOps & Security Tooling",
+    "items": [
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Burp Suite",
+      "OWASP ZAP",
+      "Semgrep",
+      "Trivy",
+      "CI/CD Security"
+    ]
+  }
+]

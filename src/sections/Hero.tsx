@@ -1,20 +1,34 @@
-import { useReducedMotion } from 'motion/react'
+import { useEffect, useState } from 'react'
 import TerminalWindow from '../components/TerminalWindow'
 import { asset } from '../content'
+const full = ">_ Hey! I'm harshitaa"
+const accent = full.indexOf('harshitaa')
 
-export default function Hero() {
-  const still = useReducedMotion()
+export default function Hero({ onAbout }: { onAbout: () => void }) {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches
+  const [n, setN] = useState(still ? full.length : 0)
+  useEffect(() => {
+    if (n >= full.length) return
+    const t = setTimeout(() => setN(n + 1), 70)
+    return () => clearTimeout(t)
+  }, [n])
   return (
-    <header className="hero" id="top">
+    <section className="hero"><div className="container"><div className="hero-grid">
       <TerminalWindow title="harshitaa-zsh">
-        <video src={asset('assets/ha-ascii-art.mp4')} autoPlay={!still} controls={!!still} muted loop playsInline aria-label="Animated ASCII portrait of Harshitaa" />
+        <video className="mac-portrait" src={asset('assets/ha-ascii-art.mp4')} autoPlay={!still} controls={still} muted loop playsInline />
       </TerminalWindow>
-      <div>
-        <h1>&gt;_ Hey! I’m harshitaa</h1>
-        <p className="identity">Cybersecurity Engineer · AI Security · Certified Ethical Hacker</p>
-        <p>I build products and tools that make technology safer, and figure out how to break and fix systems ethically. Away from the terminal I make art, explore places and show up for communities.</p>
-        <p className="links"><a href="https://github.com/imharshitaa">GitHub</a><a href="https://www.linkedin.com/in/harshitaa-ashish-85767621a/">LinkedIn</a><a href="#contact">Contact</a><a href="#about">About</a></p>
+      <div className="hero-content">
+        <h1 className="hero-heading" aria-label={full}>{full.slice(0, Math.min(n, accent))}<span className="accent">{full.slice(accent, n)}</span><span className="hero-cursor" aria-hidden="true">|</span></h1>
+        <p className="hero-subtitle">Cybersecurity Engineer · Certified Ethical Hacker</p>
+        <p className="hero-intro">I like building products and tools that make technology safer. At the same time, also figuring out how to break and fix systems ethically.</p>
+        <p className="hero-intro">Outside of work, I like to explore places, make art, show up for events, be part of communities, record and picture things that seem interesting and inspire me.</p>
+        <div className="hero-links">
+          <a className="link-btn primary" href="https://github.com/imharshitaa">GitHub</a>
+          <a className="link-btn" href="https://www.linkedin.com/in/harshitaa-ashish-85767621a/">LinkedIn</a>
+          <a className="link-btn" href="mailto:harshitaa729@gmail.com">Contact</a>
+          <button type="button" className="link-btn" onClick={onAbout}>About</button>
+        </div>
       </div>
-    </header>
+    </div></div></section>
   )
 }

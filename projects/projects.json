@@ -10,30 +10,7 @@
       "CLI",
       "Security"
     ],
-    "workflow": [
-      "Recon",
-      "Crawl",
-      "Test",
-      "Exploit",
-      "Report"
-    ],
-    "image": "bugpilot.png",
-    "featured": true
-  },
-  {
-    "file": "aivector.md",
-    "title": "AIvector",
-    "summary": "Security testing framework for automated pentesting of LLMs, AI agents and AI APIs.",
-    "repo": "https://github.com/imharshitaa/AIvector",
-    "demo": "https://imharshitaa.github.io/AIvector/demo/",
-    "stack": [
-      "Python",
-      "AI Security",
-      "LLM Testing"
-    ],
-    "workflow": [],
-    "image": "aivector.png",
-    "featured": true
+    "image": "bugpilot-preview.webp"
   },
   {
     "file": "apivector.md",
@@ -46,9 +23,20 @@
       "API Security",
       "Pentesting"
     ],
-    "workflow": [],
-    "image": "apivector.png",
-    "featured": false
+    "image": "apivector-preview.webp"
+  },
+  {
+    "file": "aivector.md",
+    "title": "AIvector",
+    "summary": "Security testing framework for automated pentesting of LLMs, AI agents and AI APIs.",
+    "repo": "https://github.com/imharshitaa/AIvector",
+    "demo": "https://imharshitaa.github.io/AIvector/demo/",
+    "stack": [
+      "Python",
+      "AI Security",
+      "LLM Testing"
+    ],
+    "image": "aivector-preview.webp"
   },
   {
     "file": "devseckit.md",
@@ -61,9 +49,7 @@
       "DevSecOps",
       "SAST/DAST"
     ],
-    "workflow": [],
-    "image": "devseckit.png",
-    "featured": false
+    "image": "devseckit-preview.webp"
   },
   {
     "file": "toolkit.md",
@@ -76,9 +62,7 @@
       "Docker",
       "Cloud Security"
     ],
-    "workflow": [],
-    "image": "toolkit.png",
-    "featured": false
+    "image": "toolkit-preview.webp"
   },
   {
     "file": "playbox.md",
@@ -91,8 +75,6 @@
       "Lab Environment",
       "OWASP"
     ],
-    "workflow": [],
-    "image": "playbox.png",
-    "featured": false
+    "image": "playbox-preview.webp"
   }
 ]

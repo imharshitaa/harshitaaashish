@@ -16,30 +16,41 @@ import { markdown } from './content'
 
 export default function App() {
   const [hash, setHash] = useState(location.hash)
+  const [loading, setLoading] = useState(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+  useEffect(() => { const t = setTimeout(() => setLoading(false), 900); return () => clearTimeout(t) }, [])
   useEffect(() => {
     const on = () => setHash(location.hash)
     addEventListener('hashchange', on)
     return () => removeEventListener('hashchange', on)
   }, [])
   const page = hash.match(/^#\/(projects|research|docs|case-studies)\/(.+)$/)
+  const list = hash === '#/research' ? 'research' : hash === '#/case-studies' ? 'case-studies' : null
+  const about = hash === '#about'
   useEffect(() => {
-    if (page) scrollTo(0, 0)
-    else if (hash.length > 1) document.getElementById(hash.slice(1))?.scrollIntoView()
+    if (page || list) scrollTo(0, 0)
+    else if (hash.length > 1 && !about) document.getElementById(hash.slice(1))?.scrollIntoView()
   }, [hash])
-  const body = page && markdown(page[1], `${page[2]}.md`)
+  const close = () => { history.replaceState(null, '', location.pathname); setHash('') }
   return (
     <>
+      {loading && <div className="site-loader" role="status"><div className="loader-terminal">
+        <div className="loader-top"><span className="loader-dot" /><span>harshitaa — zsh</span></div>
+        <div className="loader-line">initialising portfolio...</div>
+        <div className="loader-line">loading projects, research &amp; credentials</div>
+        <div className="loader-progress"><span /></div>
+      </div></div>}
       <Navbar />
       <main>
         {page ? (
-          <article className="prose reader">
-            <a href={`#${page[1] === 'docs' ? 'documentation' : page[1] === 'case-studies' ? 'research' : page[1]}`}>Back</a>
-            <Markdown remarkPlugins={[remarkGfm]}>{body || 'This document was not found.'}</Markdown>
+          <article className="container prose reader">
+            <a href={page[1] === 'projects' ? '#projects' : page[1] === 'docs' ? '#research' : `#/${page[1]}`}>← Back</a>
+            <Markdown remarkPlugins={[remarkGfm]}>{markdown(page[1], `${page[2]}.md`) || 'This document was not found.'}</Markdown>
           </article>
-        ) : (
-          <><Hero /><About /><Experience /><Projects /><Research /><Certifications /><Documentation /><ECA /><Contact /></>
+        ) : list ? <Research kind={list} /> : (
+          <><Hero onAbout={() => { location.hash = 'about' }} /><Experience /><Projects /><Certifications /><Documentation /><ECA /><Contact /></>
         )}
       </main>
+      {about && <About onClose={close} />}
       <Footer />
     </>
   )

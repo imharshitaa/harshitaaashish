@@ -1,5 +1,5 @@
-I like building products and tools that make technology safer. At the same time, I'm figuring out how to break and fix systems ethically.
+I'm Harshitaa Ashish, an AI Security Engineer II at Proofpoint. Before that I was a security research engineer at LEVO.AI, working on product security testing, API security research, and AI attack surface analysis. My work sits at the overlap between offensive security and engineering: testing systems, writing exploit code, and building tooling that makes security testing more reproducible and systematic.
 
-I studied Computer Science Engineering in Cybersecurity and Digital Forensics at Vellore Institute of Technology (2021–2025, GPA 8.01). I'm a Certified Ethical Hacker through EC-Council and completed IBM's AI Engineering Professional Certificate.
+I hold a BTech in Computer Science Engineering, specializing in Cybersecurity and Digital Forensics, from Vellore Institute of Technology (2021–2025, GPA 8.01). I'm also a Certified Ethical Hacker (CEH) through EC-Council and completed IBM's AI Engineering Professional Certificate in February 2023.
 
-Outside of work, I like to explore places, make art, show up for events, be part of communities, and record and picture things that inspire me.
+What draws me to security is the engineering depth it requires: understanding why authentication protocols break, how AI systems can be manipulated through their interfaces, and how to automate repetitive security testing so the interesting problems get the attention they deserve.
