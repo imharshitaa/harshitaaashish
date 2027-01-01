@@ -2,16 +2,19 @@
   {
     "title": "Build DevSecOps Workflow",
     "description": "Tools used for security testing in devsecops",
-    "file": "1_devsecops_workflow.md"
+    "file": "1_devsecops_workflow.md",
+    "kicker": "GUIDE / DEVSECOPS"
   },
   {
     "title": "Frameworks for Hacking",
     "description": "Framework used for security testing",
-    "file": "2_frameworks.md"
+    "file": "2_frameworks.md",
+    "kicker": "NOTES / SECURITY"
   },
   {
     "title": "API Playbook",
     "description": "Basics to know about APIs",
-    "file": "3_apis.md"
+    "file": "3_apis.md",
+    "kicker": "PLAYBOOK / API SECURITY"
   }
 ]

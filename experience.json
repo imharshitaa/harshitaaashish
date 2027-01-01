@@ -1,0 +1,89 @@
+[
+  {
+    "role": "AI Security Engineer II",
+    "organisation": "Proofpoint",
+    "dates": "Jun 2026 – Present",
+    "location": "",
+    "responsibilities": [
+      "Own end-to-end feature development, from requirements through testing and integration.",
+      "Develop scalable backend services, REST APIs, and data models.",
+      "Build reusable frontend components integrated with reliable backend services.",
+      "Collaborate cross-functionally on technical solutions and architectural decisions.",
+      "Improve code quality through testing, reviews, debugging, and optimization."
+    ],
+    "skills": [
+      "Full-Stack Development",
+      "Backend Engineering",
+      "REST APIs",
+      "Frontend Development",
+      "AI Security",
+      "Testing"
+    ]
+  },
+  {
+    "role": "Security Research Engineer",
+    "organisation": "LEVO.AI",
+    "dates": "Nov 2024 – May 2026",
+    "location": "Hyderabad, On-site",
+    "responsibilities": [
+      "Executed product security tests, identifying critical vulnerabilities across customer applications.",
+      "Benchmarked API security, DAST, AI agents, LLMs, and MCP solutions.",
+      "Researched API and AI attack vectors, documenting practical exploit scenarios.",
+      "Designed advanced security test cases, improving detection coverage by 80–90%.",
+      "Triaged vulnerabilities, prioritized risks, eliminated false positives, and verified findings.",
+      "Developed penetration-testing exploits demonstrating real-world vulnerabilities and product impact.",
+      "Automated SAST, SCA, DAST, IaC, EASM, CSPM, and container security scanning.",
+      "Integrated AI-agent orchestration into CI/CD for continuous monitoring and remediation.",
+      "Delivered client assessments, validated findings, and communicated actionable remediation strategies.",
+      "Advised customers on security improvements, business requirements, and product capabilities."
+    ],
+    "skills": [
+      "AppSec",
+      "AI Security",
+      "API Security",
+      "DevSecOps",
+      "DAST",
+      "SAST",
+      "Vulnerability Analysis",
+      "Exploit Development",
+      "CI/CD"
+    ]
+  },
+  {
+    "role": "Vulnerability Assessment & Penetration Testing",
+    "organisation": "Hazercloud",
+    "dates": "Jul 2024 – Oct 2024",
+    "location": "Kerala, India",
+    "responsibilities": [
+      "Conducted vulnerability assessments and penetration tests using open-source security tools.",
+      "Produced security reports outlining vulnerabilities, risks, and application-specific findings.",
+      "Advised customers on remediation strategies, mitigation measures, and risk reduction.",
+      "Managed client communications and guided teams on cybersecurity best practices."
+    ],
+    "skills": [
+      "Pentesting",
+      "Vulnerability Analysis",
+      "VAPT",
+      "Security Reporting",
+      "Remediation"
+    ]
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "organisation": "DarkRelay Security Labs",
+    "dates": "Apr 2024 – Jun 2024",
+    "location": "",
+    "responsibilities": [
+      "Created technical documentation, LMS courses, and practical Docker-based cloud labs.",
+      "Researched CVEs and vulnerability management methods to develop web/API test cases."
+    ],
+    "skills": [
+      "Cybersecurity Research",
+      "CVE Analysis",
+      "Docker",
+      "Technical Documentation",
+      "Web Security",
+      "API Security"
+    ]
+  }
+]

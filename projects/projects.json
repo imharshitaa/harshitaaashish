@@ -1,8 +1,81 @@
 [
-  { "file": "bugpilot.md", "title": "BUGPILOT" },
-  { "file": "toolkit.md", "title": "ToolKit" },
-  { "file": "devseckit.md", "title": "DevSecKit" },
-  { "file": "aivector.md", "title": "AIvector" },
-  { "file": "apivector.md", "title": "APIvector" },
-  { "file": "playbox.md", "title": "Playbox" }
+  {
+    "title": "Reconx",
+    "domain": "AI Security Intelligence",
+    "summary": "AI attack surface platform that discovers AI and LLM infrastructure, maps it to a threat library, runs safe red-team probes and tracks remediation.",
+    "repo": "https://github.com/imharshitaa/ai-attack-surface",
+    "demo": "https://imharshitaa.github.io/reconx/product-reconx/",
+    "stack": [
+      "AI Security",
+      "Red Teaming",
+      "FastAPI",
+      "React"
+    ],
+    "image": "assets/projects/reconx.png"
+  },
+  {
+    "title": "BugPilot",
+    "domain": "Offensive Security, Pentesting + Red Teaming",
+    "summary": "Modular CLI for authorized web and API security testing: recon, crawling, vulnerability checks, risk scoring and reporting.",
+    "repo": "https://github.com/imharshitaa/bugpilot",
+    "demo": "https://imharshitaa.github.io/bugpilot/product-page-bugpilot/",
+    "stack": [
+      "Python",
+      "CLI",
+      "API Security"
+    ],
+    "image": "assets/projects/bugpilot.png"
+  },
+  {
+    "title": "IntelRadar",
+    "domain": "Geopolitical Intelligence & OSINT",
+    "summary": "Browser-based geopolitical and financial intelligence terminal built on public, keyless data sources.",
+    "repo": "https://github.com/imharshitaa/IntelRadar",
+    "demo": "https://imharshitaa.github.io/IntelRadar/product-intelradar/",
+    "stack": [
+      "OSINT",
+      "Intelligence",
+      "Static Web"
+    ],
+    "image": "assets/projects/intelradar.png"
+  },
+  {
+    "title": "ToolKit",
+    "domain": "Security Product Tools",
+    "summary": "One command line to deploy, scan and report across open-source security tools.",
+    "repo": "https://github.com/imharshitaa/toolkit",
+    "demo": "https://imharshitaa.github.io/toolkit/product-page/",
+    "stack": [
+      "Python",
+      "Security Tooling",
+      "Reporting"
+    ],
+    "image": "assets/projects/toolkit.png"
+  },
+  {
+    "title": "DevSecKit",
+    "domain": "DevSecOps Workflows Platform",
+    "summary": "Terminal-first DevSecOps toolkit with repository scanning, orchestration, risk scoring and remediation workflows.",
+    "repo": "https://github.com/imharshitaa/devseckit",
+    "demo": "https://imharshitaa.github.io/DevSecKit/product-page-devseckit/",
+    "stack": [
+      "DevSecOps",
+      "Scanning",
+      "CI/CD"
+    ],
+    "image": "assets/projects/devseckit.png"
+  },
+  {
+    "title": "pixtar-projects",
+    "domain": "Art, Science and Animation",
+    "summary": "Creative coding playground for generative art, interactive illustrations and animation.",
+    "repo": "https://github.com/imharshitaa/pixtar-projects",
+    "demo": "",
+    "stack": [
+      "Creative Coding",
+      "Animation",
+      "Generative Art"
+    ],
+    "image": "assets/projects/pixtar-projects.png"
+  }
 ]

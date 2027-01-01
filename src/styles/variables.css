@@ -1,0 +1,15 @@
+:root {
+      --bg: #211615;
+      --bg-elevated: #2B1D1C;
+      --purple: #8E4A5B;
+      --lavender: #C69AA5;
+      --pink: #B86A78;
+      --text: #F1E8E2;
+      --text-dim: #B9A5A0;
+      --border: rgba(190, 135, 145, 0.19);
+      --border-hover: rgba(190, 135, 145, 0.42);
+      --maroon: #713747;
+      --display: 'Bricolage Grotesque Variable', sans-serif;
+  --body: 'Manrope Variable', sans-serif;
+  --mono: 'JetBrains Mono Variable', monospace;
+}
