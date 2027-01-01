@@ -23,7 +23,7 @@ export default function Hero({ onAbout }: { onAbout: () => void }) {
         <p className="hero-intro">I like building products and tools that make technology safer. At the same time, also figuring out how to break and fix systems ethically.</p>
         <p className="hero-intro">Outside of work, I like to explore places, make art, show up for events, be part of communities, record and picture things that seem interesting and inspire me.</p>
         <div className="hero-links">
-          <a className="link-btn primary" href="https://github.com/imharshitaa">GitHub</a>
+          <a className="link-btn" href="https://github.com/imharshitaa">GitHub</a>
           <a className="link-btn" href="https://www.linkedin.com/in/harshitaa-ashish-85767621a/">LinkedIn</a>
           <a className="link-btn" href="mailto:harshitaa729@gmail.com">Contact</a>
           <button type="button" className="link-btn" onClick={onAbout}>About</button>

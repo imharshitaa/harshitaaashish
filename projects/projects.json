@@ -4,14 +4,14 @@
     "domain": "AI Security Intelligence",
     "summary": "AI attack surface platform that discovers AI and LLM infrastructure, maps it to a threat library, runs safe red-team probes and tracks remediation.",
     "repo": "https://github.com/imharshitaa/ai-attack-surface",
-    "demo": "",
+    "demo": "https://imharshitaa.github.io/reconx/product-reconx/",
     "stack": [
       "AI Security",
       "Red Teaming",
       "FastAPI",
       "React"
     ],
-    "image": "reconx"
+    "image": "assets/projects/reconx.png"
   },
   {
     "title": "BugPilot",
@@ -24,7 +24,7 @@
       "CLI",
       "API Security"
     ],
-    "image": "bugpilot"
+    "image": "assets/projects/bugpilot.png"
   },
   {
     "title": "IntelRadar",
@@ -37,7 +37,7 @@
       "Intelligence",
       "Static Web"
     ],
-    "image": "intelradar"
+    "image": "assets/projects/intelradar.png"
   },
   {
     "title": "ToolKit",
@@ -50,7 +50,7 @@
       "Security Tooling",
       "Reporting"
     ],
-    "image": "toolkit"
+    "image": "assets/projects/toolkit.png"
   },
   {
     "title": "DevSecKit",
@@ -63,7 +63,7 @@
       "Scanning",
       "CI/CD"
     ],
-    "image": "devseckit"
+    "image": "assets/projects/devseckit.png"
   },
   {
     "title": "pixtar-projects",
@@ -76,45 +76,6 @@
       "Animation",
       "Generative Art"
     ],
-    "image": "pixtar-projects"
-  },
-  {
-    "title": "APIvector",
-    "domain": "API Security",
-    "summary": "API security testing toolkit for structured vulnerability discovery and exploit validation.",
-    "repo": "https://github.com/imharshitaa/APIvector",
-    "demo": "https://imharshitaa.github.io/APIvector/demo/",
-    "stack": [
-      "Python",
-      "API Security",
-      "Pentesting"
-    ],
-    "image": "apivector"
-  },
-  {
-    "title": "AIvector",
-    "domain": "AI Security",
-    "summary": "Security testing framework for automated pentesting of LLMs, AI agents and AI APIs.",
-    "repo": "https://github.com/imharshitaa/AIvector",
-    "demo": "https://imharshitaa.github.io/AIvector/demo/",
-    "stack": [
-      "Python",
-      "AI Security",
-      "LLM Testing"
-    ],
-    "image": "aivector"
-  },
-  {
-    "title": "Playbox",
-    "domain": "Security Labs",
-    "summary": "Vulnerable lab environment for security testing and attack simulation across multiple domains.",
-    "repo": "https://github.com/imharshitaa/playbox",
-    "demo": "",
-    "stack": [
-      "Docker",
-      "Lab Environment",
-      "OWASP"
-    ],
-    "image": "playbox"
+    "image": "assets/projects/pixtar-projects.png"
   }
 ]

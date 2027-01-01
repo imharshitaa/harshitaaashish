@@ -1,1 +1,1 @@
-Name each image after the project in lowercase: reconx.png, bugpilot.png, intelradar.png, toolkit.png, devseckit.png, pixtar-projects.png (.jpg and .webp also work). Rebuild and it appears on the card.
+Put a screenshot here, e.g. bugpilot.png. Its path must match "image" in projects/projects.json (case matters). For another name or type, edit that line: "image": "assets/projects/my-shot.jpg"

@@ -19,7 +19,7 @@ export default function Certifications() {
         {others.map(c => (
           <li className="badge" tabIndex={0} key={c.title}>
             <img src={src(c.image)} alt={c.title} loading="lazy" />
-            <div className="badge-info"><b>{c.title}</b><span>{[c.issuer, c.date].filter(Boolean).join(' · ')}</span><span>{c.description}</span></div>
+            <div className="badge-info"><b>{c.title}</b><span>{c.issuer}</span></div>
           </li>
         ))}
       </ul>

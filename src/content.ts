@@ -22,5 +22,5 @@ export function entryLink(folder: string, e: Entry) {
   if (f.endsWith('.md')) return `#/${folder}/${slug(f)}`
   return asset(`${folder}/${f}`)
 }
-/** Any png, jpg or webp in assets/projects named after the project. */
-export const projectImage = (name: string) => ['png', 'jpg', 'jpeg', 'webp'].map(x => asset(`assets/projects/${name}.${x}`)).find(Boolean)
+/** The image path written in projects.json, if that file exists. */
+export const projectImage = (path: string) => asset(path)

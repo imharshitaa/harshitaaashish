@@ -58,7 +58,7 @@
 
     .logo {
       font-family: var(--mono);
-      font-size: clamp(14px, 1.15vw, 17px);
+      font-size: clamp(17px, 1.15vw, 20px);
       font-weight: 500;
       color: var(--lavender);
       letter-spacing: -0.25px;
@@ -89,7 +89,7 @@
 
     nav a {
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
       color: var(--text-dim);
       text-transform: uppercase;
       letter-spacing: 0.8px;
@@ -169,7 +169,7 @@
     .mac-dot-close { background: #FF5F57; }
     .mac-dot-minimize { background: #FEBC2E; }
     .mac-dot-expand { background: #28C840; }
-    .mac-window-title { color: #D5CDCB; font: 500 15px var(--body); white-space: nowrap; }
+    .mac-window-title { color: #D5CDCB; font: 500 18px var(--body); white-space: nowrap; }
     .mac-titlebar-spacer { width: 44px; }
     .mac-image-wrap { position: relative; overflow: hidden; line-height: 0; background: #090809; }
     .mac-portrait {
@@ -184,7 +184,7 @@
     @media (max-width: 600px) {
       .portrait-frame { width: min(100%, 430px); max-width: 430px; margin: 24px auto 0; }
       .mac-titlebar { min-height: 41px; }
-      .mac-window-title { font-size: 14px; }
+      .mac-window-title { font-size: 17px; }
       .mac-dot { width: 12px; height: 12px; }
     }
 
@@ -196,7 +196,7 @@
     .hero-heading {
       font-family: var(--display);
       /* Keep the complete intro on one line without overpowering the portrait. */
-      font-size: clamp(22px, 2.35vw, 35px);
+      font-size: clamp(25px, 2.35vw, 38px);
       font-weight: 700;
       line-height: 1.2;
       letter-spacing: -1.1px;
@@ -206,7 +206,7 @@
 
     @media (max-width: 640px) {
       .hero-heading {
-        font-size: clamp(20px, 4.8vw, 28px);
+        font-size: clamp(23px, 4.8vw, 31px);
         letter-spacing: -.7px;
         white-space: nowrap;
       }
@@ -235,7 +235,7 @@
 
     .hero-subtitle {
       font-family: var(--mono);
-      font-size: 18px;
+      font-size: 21px;
       color: var(--text-dim);
       /* Give the subtitle a clearer visual break before the introduction. */
       margin-bottom: 38px;
@@ -244,7 +244,7 @@
     }
 
     .hero-intro {
-      font-size: 19px;
+      font-size: 22px;
       color: var(--text);
       max-width: 520px;
       margin-bottom: 14px;
@@ -269,7 +269,7 @@
       border: 1px solid var(--border);
       border-radius: 8px;
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
       color: var(--text);
       background: transparent;
       transition: all 0.2s ease;
@@ -296,7 +296,7 @@
     button.link-btn {
       cursor: pointer;
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
     }
 
     .about-view {
@@ -329,7 +329,7 @@
 
     .section-title {
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
       font-weight: 500;
       color: var(--lavender);
       text-transform: uppercase;
@@ -353,7 +353,7 @@
     }
 
     .about-text {
-      font-size: 18px;
+      font-size: 21px;
       color: var(--text);
     }
 
@@ -374,7 +374,7 @@
 
     .cert-mini h4 {
       font-family: var(--mono);
-      font-size: 15px;
+      font-size: 18px;
       color: var(--pink);
       margin-bottom: 12px;
       letter-spacing: 0.5px;
@@ -393,12 +393,12 @@
     }
 
     .cert-name {
-      font-size: 17px;
+      font-size: 20px;
       color: var(--text);
     }
 
     .cert-org {
-      font-size: 15px;
+      font-size: 18px;
       color: var(--text-dim);
     }
 
@@ -444,21 +444,21 @@
 
     .project-index {
       font-family: var(--mono);
-      font-size: 14px;
+      font-size: 17px;
       color: var(--pink);
       letter-spacing: 1px;
     }
 
     .project-title {
       font-family: var(--mono);
-      font-size: 21px;
+      font-size: 24px;
       font-weight: 700;
       color: var(--text);
       margin-bottom: 8px;
     }
 
     .project-desc {
-      font-size: 17px;
+      font-size: 20px;
       color: var(--text-dim);
       margin-bottom: 16px;
       line-height: 1.5;
@@ -473,7 +473,7 @@
 
     .project-tag {
       font-family: var(--mono);
-      font-size: 13px;
+      font-size: 16px;
       color: var(--purple);
       background: rgba(139, 92, 246, 0.12);
       padding: 6px 12px;
@@ -490,7 +490,7 @@
 
     .project-link {
       font-family: var(--mono);
-      font-size: 15px;
+      font-size: 18px;
       color: var(--text-dim);
     }
 
@@ -530,7 +530,7 @@
 
     .skill-category h4 {
       font-family: var(--mono);
-      font-size: 17px;
+      font-size: 20px;
       font-weight: 600;
       color: var(--purple);
       margin-bottom: 16px;
@@ -544,7 +544,7 @@
     }
 
     .skill-item {
-      font-size: 16px;
+      font-size: 19px;
       color: var(--text);
       padding: 8px 14px;
       background: rgba(139, 92, 246, 0.06);
@@ -584,7 +584,7 @@
 
     .exp-tab {
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
       text-align: left;
       color: var(--text-dim);
       background: transparent;
@@ -626,7 +626,7 @@
     }
 
     .exp-role {
-      font-size: 21px;
+      font-size: 24px;
       font-weight: 600;
       color: var(--text);
       margin-bottom: 6px;
@@ -638,7 +638,7 @@
 
     .exp-meta {
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
       color: var(--text-dim);
       margin-bottom: 20px;
     }
@@ -652,7 +652,7 @@
       position: relative;
       padding-left: 24px;
       margin-bottom: 10px;
-      font-size: 17px;
+      font-size: 20px;
       color: var(--text-dim);
       line-height: 1.55;
     }
@@ -703,19 +703,19 @@
     }
 
     .research-info h4 {
-      font-size: 18px;
+      font-size: 21px;
       color: var(--text);
       margin-bottom: 4px;
     }
 
     .research-info p {
-      font-size: 16px;
+      font-size: 19px;
       color: var(--text-dim);
     }
 
     .research-arrow {
       color: var(--pink);
-      font-size: 21px;
+      font-size: 24px;
     }
 
     .doc-links {
@@ -727,7 +727,7 @@
 
     .doc-links a {
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 19px;
       color: var(--lavender);
     }
 
@@ -776,19 +776,19 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       font-family: var(--mono);
-      font-size: 19px;
+      font-size: 22px;
       color: var(--purple);
       background: rgba(139, 92, 246, 0.08);
     }
 
     .contact-info h4 {
-      font-size: 17px;
+      font-size: 20px;
       color: var(--text);
       margin-bottom: 2px;
     }
 
     .contact-info p {
-      font-size: 16px;
+      font-size: 19px;
       color: var(--text-dim);
     }
 
@@ -801,7 +801,7 @@
 
     .footer-text {
       font-family: var(--mono);
-      font-size: 15px;
+      font-size: 18px;
       color: var(--text-dim);
       letter-spacing: 0.5px;
     }
@@ -817,23 +817,23 @@
       header { padding: 22px 0; }
       .header-inner { gap: 38px; }
       nav { gap: 16px 32px; }
-      nav a { font-size: 15px; letter-spacing: 1px; }
+      nav a { font-size: 18px; letter-spacing: 1px; }
       .hero { padding: clamp(78px, 8vw, 118px) 0 clamp(98px, 10vw, 140px); }
       .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: clamp(50px, 6vw, 102px); align-items: center; }
       .portrait-frame { width: 100%; max-width: 760px; justify-self: center; }
       #ascii-canvas { width: 100%; max-width: 760px; }
       .hero-content { max-width: 560px; justify-self: start; }
-      .hero-heading { font-size: clamp(33px, 2.6vw, 45px); line-height: 1.28; white-space: normal; margin-bottom: 16px; }
-      .hero-subtitle { font-size: 17px; line-height: 1.8; margin-bottom: 30px; }
-      .hero-intro { font-size: 18px; line-height: 1.9; max-width: 54ch; }
+      .hero-heading { font-size: clamp(36px, 2.6vw, 48px); line-height: 1.28; white-space: normal; margin-bottom: 16px; }
+      .hero-subtitle { font-size: 20px; line-height: 1.8; margin-bottom: 30px; }
+      .hero-intro { font-size: 21px; line-height: 1.9; max-width: 54ch; }
       .hero-links { gap: 14px; margin-top: 24px; }
-      .link-btn, button.link-btn { padding: 14px 19px; font-size: 15px; }
+      .link-btn, button.link-btn { padding: 14px 19px; font-size: 18px; }
       section { padding: 78px 0; }
       .section-title { margin-bottom: 30px; }
       .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
       .project-card { padding: 26px; }
-      .project-title { font-size: 21px; }
-      .project-description { font-size: 17px; line-height: 1.8; }
+      .project-title { font-size: 24px; }
+      .project-description { font-size: 20px; line-height: 1.8; }
       .exp-wrap { grid-template-columns: 220px minmax(0, 1fr); gap: 36px; }
       .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
       .contact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
@@ -875,7 +875,7 @@
       .hero-heading {
         white-space: normal;
         overflow-wrap: anywhere;
-        font-size: clamp(27px, 4.6vw, 37px);
+        font-size: clamp(30px, 4.6vw, 40px);
       }
 
       .hero-subtitle {
@@ -937,7 +937,7 @@
         max-width: 100%;
         white-space: normal;
         overflow-wrap: anywhere;
-        font-size: 15px;
+        font-size: 18px;
         line-height: 1.5;
       }
 
@@ -960,7 +960,7 @@
 
       nav a {
         flex: 0 0 auto;
-        font-size: 14px;
+        font-size: 17px;
         letter-spacing: 0.55px;
         padding: 9px 0;
         white-space: nowrap;
@@ -979,20 +979,20 @@
       }
 
       .hero-heading {
-        font-size: clamp(25px, 6.4vw, 33px);
+        font-size: clamp(28px, 6.4vw, 36px);
         line-height: 1.35;
         margin-bottom: 8px;
       }
 
       .hero-subtitle {
-        font-size: 15px;
+        font-size: 18px;
         line-height: 1.8;
         margin-bottom: 30px;
         letter-spacing: 0.1px;
       }
 
       .hero-intro {
-        font-size: 18px;
+        font-size: 21px;
         line-height: 1.75;
         margin-bottom: 14px;
       }
@@ -1009,7 +1009,7 @@
       button.link-btn {
         min-height: 46px;
         padding: 13px 16px;
-        font-size: 15px;
+        font-size: 18px;
       }
 
       section {
@@ -1017,7 +1017,7 @@
       }
 
       .section-title {
-        font-size: 15px;
+        font-size: 18px;
         letter-spacing: 1.5px;
         margin-bottom: 24px;
         overflow-wrap: anywhere;
@@ -1038,7 +1038,7 @@
       }
 
       .project-title {
-        font-size: 19px;
+        font-size: 22px;
         overflow-wrap: anywhere;
       }
 
@@ -1057,16 +1057,16 @@
       .exp-tab {
         flex: 0 0 auto;
         padding: 14px 16px;
-        font-size: 15px;
+        font-size: 18px;
       }
 
       .exp-role {
-        font-size: 20px;
+        font-size: 23px;
         line-height: 1.45;
       }
 
       .exp-meta {
-        font-size: 14px;
+        font-size: 17px;
         line-height: 1.7;
         overflow-wrap: anywhere;
       }
@@ -1085,7 +1085,7 @@
       }
 
       .doc-links a {
-        font-size: 15px;
+        font-size: 18px;
         line-height: 1.7;
       }
 
@@ -1117,7 +1117,7 @@
       }
 
       .footer-text {
-        font-size: 13px;
+        font-size: 16px;
         overflow-wrap: anywhere;
       }
     }
@@ -1129,7 +1129,7 @@
       }
 
       .hero-heading {
-        font-size: 24px;
+        font-size: 27px;
       }
 
       .hero-links {
@@ -1139,7 +1139,7 @@
       .link-btn,
       button.link-btn {
         padding: 12px 13px;
-        font-size: 14px;
+        font-size: 17px;
       }
 
       .exp-tabs {
@@ -1177,7 +1177,7 @@
     }
 
 
-    .documentation-intro { color: var(--text-dim); max-width: 620px; margin: -15px 0 25px; font-size: 18px; }
+    .documentation-intro { color: var(--text-dim); max-width: 620px; margin: -15px 0 25px; font-size: 21px; }
     .documentation-carousel-wrap { position: relative; display: flex; align-items: center; gap: 14px; }
     .documentation-carousel {
       display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 31%);
@@ -1195,18 +1195,18 @@
       transition: transform .22s ease, border-color .22s ease, background .22s ease;
     }
     .documentation-card:hover { transform: translateY(-4px); border-color: var(--border-hover); background: #332020; color: var(--text); }
-    .doc-kicker { color: #C58C98; font: 500 13px var(--mono); letter-spacing: 1.1px; }
-    .documentation-card h3 { font: 600 25px var(--display); margin: 23px 0 9px; line-height: 1.2; }
-    .documentation-card p { color: var(--text-dim); font-size: 16px; line-height: 1.65; }
-    .doc-open { margin-top: auto; padding-top: 22px; color: #D49AA6; font-size: 15px; font-weight: 600; }
-    .doc-scroll { flex: 0 0 36px; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--border); background: #302020; color: #E8D9D5; font: 27px/1 var(--body); cursor: pointer; }
+    .doc-kicker { color: #C58C98; font: 500 16px var(--mono); letter-spacing: 1.1px; }
+    .documentation-card h3 { font: 600 28px var(--display); margin: 23px 0 9px; line-height: 1.2; }
+    .documentation-card p { color: var(--text-dim); font-size: 19px; line-height: 1.65; }
+    .doc-open { margin-top: auto; padding-top: 22px; color: #D49AA6; font-size: 18px; font-weight: 600; }
+    .doc-scroll { flex: 0 0 36px; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--border); background: #302020; color: #E8D9D5; font: 30px/1 var(--body); cursor: pointer; }
     .doc-scroll:hover { background: #75404F; }
-    .doc-carousel-hint { display: flex; justify-content: space-between; color: #A88D89; font: 13px var(--mono); letter-spacing: 1px; margin-top: 5px; }
+    .doc-carousel-hint { display: flex; justify-content: space-between; color: #A88D89; font: 16px var(--mono); letter-spacing: 1px; margin-top: 5px; }
     .doc-carousel-hint span { color: #D19AA5; }
     @media (max-width: 760px) {
       .documentation-carousel { grid-auto-columns: minmax(245px, 78%); }
       .doc-scroll { display: none; }
-      .documentation-intro { font-size: 17px; }
+      .documentation-intro { font-size: 20px; }
     }
     @media (prefers-reduced-motion: reduce) { .documentation-carousel { scroll-behavior: auto; } .documentation-card { transition: none; } }
 
@@ -1232,13 +1232,13 @@
       }
       .portrait-frame, #ascii-canvas { max-width: 760px; }
       .hero-content { max-width: 620px; }
-      .hero-heading { font-size: clamp(28px, 2.35vw, 38px); }
-      .hero-subtitle { font-size: 18px; }
-      .hero-intro { font-size: 19px; line-height: 1.95; }
+      .hero-heading { font-size: clamp(31px, 2.35vw, 41px); }
+      .hero-subtitle { font-size: 21px; }
+      .hero-intro { font-size: 22px; line-height: 1.95; }
     }
 
     .certifications-intro {
-      color: var(--text-dim); max-width: 680px; margin: -12px 0 28px; font-size: 17px;
+      color: var(--text-dim); max-width: 680px; margin: -12px 0 28px; font-size: 20px;
     }
     .certifications-grid {
       display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
@@ -1254,26 +1254,26 @@
     }
     .certification-topline {
       display: flex; align-items: center; justify-content: space-between; gap: 18px;
-      color: var(--pink); font: 14px var(--mono); letter-spacing: .8px;
+      color: var(--pink); font: 17px var(--mono); letter-spacing: .8px;
     }
     .certification-mark {
       display: inline-grid; place-items: center; width: 44px; height: 44px;
       border: 1px solid rgba(180, 104, 124, .5); border-radius: 50%;
-      color: var(--text); font: 600 14px var(--mono);
+      color: var(--text); font: 600 17px var(--mono);
     }
-    .certification-card h3 { margin: 24px 0 7px; color: var(--text); font: 600 24px var(--display); }
-    .certification-issuer { color: var(--text-dim); font-size: 17px; margin-bottom: 20px; }
+    .certification-card h3 { margin: 24px 0 7px; color: var(--text); font: 600 27px var(--display); }
+    .certification-issuer { color: var(--text-dim); font-size: 20px; margin-bottom: 20px; }
     .certification-meta {
       display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 20px;
       padding-top: 15px; border-top: 1px solid var(--border);
-      color: var(--text-dim); font: 14px var(--mono);
+      color: var(--text-dim); font: 17px var(--mono);
     }
     @media (max-width: 900px) {
       .certifications-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
       .certification-card { padding: 22px; min-height: 0; }
-      .certification-card h3 { font-size: 21px; }
+      .certification-card h3 { font-size: 24px; }
       .certification-meta { flex-direction: column; }
     }
 
@@ -1288,7 +1288,7 @@
       width: min(360px, calc(100vw - 50px)); padding: 20px 22px 22px;
       border: 1px solid rgba(206, 151, 130, .28); border-radius: 12px;
       background: #180f0f; box-shadow: 0 18px 60px rgba(0,0,0,.28);
-      font: 15px/1.8 var(--mono);
+      font: 18px/1.8 var(--mono);
     }
     .loader-top { display: flex; align-items: center; gap: 9px; padding-bottom: 14px; margin-bottom: 13px; border-bottom: 1px solid rgba(206,151,130,.18); color: #c99b91; }
     .loader-dot { width: 10px; height: 10px; border-radius: 50%; background: #b66a78; }
@@ -1307,7 +1307,7 @@
     }
     .project-preview img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .45s ease; }
     .project-card:hover .project-preview img { transform: scale(1.035); }
-    .project-preview-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(240,220,207,.7); font: 15px "IBM Plex Mono",monospace; letter-spacing: 2px; }
+    .project-preview-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(240,220,207,.7); font: 18px "IBM Plex Mono",monospace; letter-spacing: 2px; }
     .project-card { overflow: hidden; }
 
     /* Certification image appears only while hovering/focusing the card */

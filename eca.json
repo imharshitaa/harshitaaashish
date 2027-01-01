@@ -1,1 +1,15 @@
-[]
+{
+  "accounts": [
+    {
+      "title": "Places & me",
+      "text": "Travel, places and moments from my life.",
+      "url": "https://www.instagram.com/harshitaaa.ig/"
+    },
+    {
+      "title": "Things I love",
+      "text": "My hobbies and the stuff I like doing.",
+      "url": "https://www.instagram.com/hotsshhiit/"
+    }
+  ],
+  "gallery": []
+}

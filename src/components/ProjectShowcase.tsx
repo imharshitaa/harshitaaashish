@@ -12,11 +12,10 @@ export default function ProjectShowcase({ project: p, index }: { project: Projec
       <h3 className="project-title">{p.title}</h3>
       <p className="project-domain">{p.domain}</p>
       <p className="project-desc">{p.summary}</p>
-      <div className="project-tags">{p.stack.map(t => <span className="project-tag" key={t}>{t}</span>)}</div>
       <div className="project-links">
-        <a className="project-link" href={p.repo}>GitHub <span className="arrow">→</span></a>
-        {p.demo && <a className="project-link" href={p.demo}>Demo <span className="arrow">→</span></a>}
+        {p.demo ? <a className="link-btn" href={p.demo} target="_blank" rel="noopener">Demo</a> : <span className="project-soon">Demo coming soon</span>}
       </div>
+      <div className="project-tags">{p.stack.map(t => <span className="project-tag" key={t}>{t}</span>)}</div>
     </article>
   )
 }

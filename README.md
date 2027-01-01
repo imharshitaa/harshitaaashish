@@ -7,7 +7,7 @@ Run: `npm install`, `npm run dev`. Check: `npm run build`, `npm run preview`.
 |---|---|
 | About | `about/about.md` |
 | Projects | `projects/projects.json` |
-| Project images | Add to `assets/projects/` as `reconx`, `bugpilot`, `intelradar`, `toolkit`, `devseckit` or `pixtar-projects` + `.png`, `.jpg` or `.webp` |
+| Project images | Put the file in `assets/projects/` and set that project's `image` path in `projects/projects.json` |
 | Research, docs, case studies | the folder's `.json` + the file |
 | Experience, certifications | `experience.json`, `certifications.json` (images in `assets/certifications/`) |
-| Creative work | `eca.json` + `assets/eca/` |
+| Instagram links, creative work | `eca.json` + `assets/eca/` |

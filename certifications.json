@@ -13,42 +13,36 @@
     "issuer": "IBM",
     "date": "Feb 2023",
     "image": "badge-3.png",
-    "credentialId": "Y83V97R9CYBK",
-    "description": "Professional certificate covering machine learning and deep learning with Python."
+    "credentialId": "Y83V97R9CYBK"
   },
   {
     "title": "IT Support Certificate",
     "issuer": "Google",
     "date": "",
-    "image": "badge-4.png",
-    "description": "Certificate in IT support fundamentals."
+    "image": "badge-4.png"
   },
   {
     "title": "Penetration Testing, Incident Response and Forensics",
     "issuer": "IBM",
     "date": "",
-    "image": "badge-5.png",
-    "description": "Course badge in penetration testing, incident response and digital forensics."
+    "image": "badge-5.png"
   },
   {
     "title": "Machine Learning with Python",
     "issuer": "IBM",
     "date": "",
-    "image": "badge-6.png",
-    "description": "Course badge in machine learning using Python."
+    "image": "badge-6.png"
   },
   {
     "title": "Computer Vision and Image Processing Essentials",
     "issuer": "IBM",
     "date": "",
-    "image": "badge-7.png",
-    "description": "Course badge in computer vision and image processing basics."
+    "image": "badge-7.png"
   },
   {
     "title": "Networking Basics",
     "issuer": "Cisco Networking Academy",
     "date": "",
-    "image": "badge-1.png",
-    "description": "Badge in computer networking fundamentals."
+    "image": "badge-1.png"
   }
 ]
