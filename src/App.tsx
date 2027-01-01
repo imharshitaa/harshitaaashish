@@ -41,7 +41,7 @@ export default function App() {
             <Markdown remarkPlugins={[remarkGfm]}>{markdown(page[1], `${page[2]}.md`) || 'This document was not found.'}</Markdown>
           </article>
         ) : (
-          <><Hero onAbout={() => { location.hash = 'about' }} /><Experience /><Projects /><Certifications /><Documentation /><ECA /><Contact /></>
+          <><Hero ready={!loading} onAbout={() => { location.hash = 'about' }} /><Experience /><Projects /><Certifications /><Documentation /><ECA /><Contact /></>
         )}
       </main>
       {about && <About onClose={close} />}

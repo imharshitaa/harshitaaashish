@@ -12,6 +12,8 @@
     "@fontsource-variable/bricolage-grotesque": "^6.0.3",
     "@fontsource-variable/jetbrains-mono": "^6.0.3",
     "@fontsource-variable/manrope": "^6.0.1",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@vitejs/plugin-react": "^4.3.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

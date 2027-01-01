@@ -1,17 +1,17 @@
 import { useEffect, useState } from 'react'
 import TerminalWindow from '../components/TerminalWindow'
 import { asset } from '../content'
-const full = ">_ Hey! I'm harshitaa"
-const accent = full.indexOf('harshitaa')
+const full = ">_ Hey! I'm Harshitaa"
+const accent = full.indexOf('Harshitaa')
 
-export default function Hero({ onAbout }: { onAbout: () => void }) {
+export default function Hero({ onAbout, ready }: { onAbout: () => void; ready: boolean }) {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches
   const [n, setN] = useState(still ? full.length : 0)
   useEffect(() => {
-    if (n >= full.length) return
-    const t = setTimeout(() => setN(n + 1), 70)
+    if (!ready || n >= full.length) return
+    const t = setTimeout(() => setN(n + 1), 90)
     return () => clearTimeout(t)
-  }, [n])
+  }, [n, ready])
   return (
     <section className="hero"><div className="container"><div className="hero-grid">
       <TerminalWindow title="harshitaa-zsh">
