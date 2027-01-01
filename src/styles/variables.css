@@ -1,0 +1,5 @@
+:root {
+  --bg: #170d12; --surface: #221218; --maroon: #5c1a2b; --plum: #2b1732; --ink: #f3ebe2; --muted: #b9a6a4; --rose: #d59aa3; --line: #46292f;
+  --serif: 'Libre Baskerville', Baskerville, Georgia, serif; --sans: 'Instrument Sans', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, monospace;
+  color-scheme: dark;
+}

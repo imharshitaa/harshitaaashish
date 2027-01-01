@@ -1,0 +1,11 @@
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { background: var(--bg); color: var(--ink); font: 16px/1.7 var(--sans); overflow-x: hidden; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.2; }
+a { color: var(--rose); text-underline-offset: 4px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+img, video { max-width: 100%; display: block; }
+main { max-width: 1180px; margin: auto; padding: 0 24px; }
+section { padding: 88px 0; border-top: 1px solid var(--line); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }

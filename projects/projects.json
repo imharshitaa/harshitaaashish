@@ -1,8 +1,98 @@
 [
-  { "file": "bugpilot.md", "title": "BUGPILOT" },
-  { "file": "toolkit.md", "title": "ToolKit" },
-  { "file": "devseckit.md", "title": "DevSecKit" },
-  { "file": "aivector.md", "title": "AIvector" },
-  { "file": "apivector.md", "title": "APIvector" },
-  { "file": "playbox.md", "title": "Playbox" }
+  {
+    "file": "bugpilot.md",
+    "title": "BugPilot",
+    "summary": "Offensive security orchestration platform for automated application testing and vulnerability validation.",
+    "repo": "https://github.com/imharshitaa/bugpilot",
+    "demo": "https://imharshitaa.github.io/bugpilot/demo/",
+    "stack": [
+      "Python",
+      "CLI",
+      "Security"
+    ],
+    "workflow": [
+      "Recon",
+      "Crawl",
+      "Test",
+      "Exploit",
+      "Report"
+    ],
+    "image": "bugpilot.png",
+    "featured": true
+  },
+  {
+    "file": "aivector.md",
+    "title": "AIvector",
+    "summary": "Security testing framework for automated pentesting of LLMs, AI agents and AI APIs.",
+    "repo": "https://github.com/imharshitaa/AIvector",
+    "demo": "https://imharshitaa.github.io/AIvector/demo/",
+    "stack": [
+      "Python",
+      "AI Security",
+      "LLM Testing"
+    ],
+    "workflow": [],
+    "image": "aivector.png",
+    "featured": true
+  },
+  {
+    "file": "apivector.md",
+    "title": "APIvector",
+    "summary": "API security testing toolkit for structured vulnerability discovery and exploit validation.",
+    "repo": "https://github.com/imharshitaa/APIvector",
+    "demo": "https://imharshitaa.github.io/APIvector/demo/",
+    "stack": [
+      "Python",
+      "API Security",
+      "Pentesting"
+    ],
+    "workflow": [],
+    "image": "apivector.png",
+    "featured": false
+  },
+  {
+    "file": "devseckit.md",
+    "title": "DevSecKit",
+    "summary": "DevSecOps security scanner orchestrator for automated multi-category security testing.",
+    "repo": "https://github.com/imharshitaa/DevSecKit",
+    "demo": "",
+    "stack": [
+      "Python",
+      "DevSecOps",
+      "SAST/DAST"
+    ],
+    "workflow": [],
+    "image": "devseckit.png",
+    "featured": false
+  },
+  {
+    "file": "toolkit.md",
+    "title": "ToolKit",
+    "summary": "Cloud-native cybersecurity tool deployment and orchestration framework.",
+    "repo": "https://github.com/imharshitaa/toolkit",
+    "demo": "",
+    "stack": [
+      "Python",
+      "Docker",
+      "Cloud Security"
+    ],
+    "workflow": [],
+    "image": "toolkit.png",
+    "featured": false
+  },
+  {
+    "file": "playbox.md",
+    "title": "Playbox",
+    "summary": "Vulnerable lab environment for security testing and attack simulation across multiple domains.",
+    "repo": "https://github.com/imharshitaa/playbox",
+    "demo": "",
+    "stack": [
+      "Docker",
+      "Lab Environment",
+      "OWASP"
+    ],
+    "workflow": [],
+    "image": "playbox.png",
+    "featured": false
+  }
 ]

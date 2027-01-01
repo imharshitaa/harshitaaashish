@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Certified Ethical Hacker (CEH)",
+    "issuer": "EC-Council",
+    "date": "Dec 2023",
+    "image": "badge-ceh.png",
+    "credentialId": "ECC1850769342",
+    "url": "https://aspen.eccouncil.org/VerifyBadge?type=certification&a=FxpakOo7ywuC1HgboOhujMXgpvC+pMo4CnfWbaJ0NEQ="
+  },
+  {
+    "title": "AI Engineering Professional Certificate",
+    "issuer": "IBM",
+    "date": "Feb 2023",
+    "image": "badge-3.png",
+    "credentialId": "Y83V97R9CYBK"
+  },
+  {
+    "title": "IT Support Certificate",
+    "issuer": "Google",
+    "date": "",
+    "image": "badge-4.png"
+  },
+  {
+    "title": "Penetration Testing, Incident Response and Forensics",
+    "issuer": "IBM",
+    "date": "",
+    "image": "badge-5.png"
+  },
+  {
+    "title": "Machine Learning with Python",
+    "issuer": "IBM",
+    "date": "",
+    "image": "badge-6.png"
+  },
+  {
+    "title": "Computer Vision and Image Processing Essentials",
+    "issuer": "IBM",
+    "date": "",
+    "image": "badge-7.png"
+  },
+  {
+    "title": "Networking Basics",
+    "issuer": "Cisco Networking Academy",
+    "date": "",
+    "image": "badge-1.png"
+  }
+]
