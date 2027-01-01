@@ -9,4 +9,7 @@
       --border: rgba(190, 135, 145, 0.19);
       --border-hover: rgba(190, 135, 145, 0.42);
       --maroon: #713747;
-    }
+      --display: 'Bricolage Grotesque Variable', sans-serif;
+  --body: 'Manrope Variable', sans-serif;
+  --mono: 'JetBrains Mono Variable', monospace;
+}

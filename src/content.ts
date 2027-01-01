@@ -3,10 +3,10 @@ import researchList from '../research/research.json'
 import docList from '../docs/docs.json'
 import caseList from '../case-studies/case_studies.json'
 
-const md = import.meta.glob(['../{projects,research,docs,case-studies,about}/*.md'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>
+const md = import.meta.glob(['../{research,docs,case-studies,about}/*.md'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 const urls = import.meta.glob(['../{research,case-studies}/*.{pdf,html}', '../assets/{projects,certifications,eca}/*.{png,jpg,jpeg,webp,gif,mp4}', '../assets/ha-ascii-art.mp4'], { query: '?url', import: 'default', eager: true }) as Record<string, string>
 
-export type Project = { file: string; title: string; summary: string; repo: string; demo?: string; stack: string[]; image?: string;  }
+export type Project = { title: string; domain: string; summary: string; repo: string; demo: string; stack: string[]; image: string }
 export type Entry = { title: string; description: string; file?: string; href?: string; kicker?: string }
 export const projects: Project[] = projectList
 export const research: Entry[] = researchList
@@ -22,3 +22,5 @@ export function entryLink(folder: string, e: Entry) {
   if (f.endsWith('.md')) return `#/${folder}/${slug(f)}`
   return asset(`${folder}/${f}`)
 }
+/** Any png, jpg or webp in assets/projects named after the project. */
+export const projectImage = (name: string) => ['png', 'jpg', 'jpeg', 'webp'].map(x => asset(`assets/projects/${name}.${x}`)).find(Boolean)

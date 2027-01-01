@@ -1,20 +1,86 @@
 [
   {
-    "file": "bugpilot.md",
+    "title": "Reconx",
+    "domain": "AI Security Intelligence",
+    "summary": "AI attack surface platform that discovers AI and LLM infrastructure, maps it to a threat library, runs safe red-team probes and tracks remediation.",
+    "repo": "https://github.com/imharshitaa/ai-attack-surface",
+    "demo": "",
+    "stack": [
+      "AI Security",
+      "Red Teaming",
+      "FastAPI",
+      "React"
+    ],
+    "image": "reconx"
+  },
+  {
     "title": "BugPilot",
-    "summary": "Offensive security orchestration platform for automated application testing and vulnerability validation.",
+    "domain": "Offensive Security, Pentesting + Red Teaming",
+    "summary": "Modular CLI for authorized web and API security testing: recon, crawling, vulnerability checks, risk scoring and reporting.",
     "repo": "https://github.com/imharshitaa/bugpilot",
-    "demo": "https://imharshitaa.github.io/bugpilot/demo/",
+    "demo": "https://imharshitaa.github.io/bugpilot/product-page-bugpilot/",
     "stack": [
       "Python",
       "CLI",
-      "Security"
+      "API Security"
     ],
-    "image": "bugpilot-preview.webp"
+    "image": "bugpilot"
   },
   {
-    "file": "apivector.md",
+    "title": "IntelRadar",
+    "domain": "Geopolitical Intelligence & OSINT",
+    "summary": "Browser-based geopolitical and financial intelligence terminal built on public, keyless data sources.",
+    "repo": "https://github.com/imharshitaa/IntelRadar",
+    "demo": "https://imharshitaa.github.io/IntelRadar/product-intelradar/",
+    "stack": [
+      "OSINT",
+      "Intelligence",
+      "Static Web"
+    ],
+    "image": "intelradar"
+  },
+  {
+    "title": "ToolKit",
+    "domain": "Security Product Tools",
+    "summary": "One command line to deploy, scan and report across open-source security tools.",
+    "repo": "https://github.com/imharshitaa/toolkit",
+    "demo": "https://imharshitaa.github.io/toolkit/product-page/",
+    "stack": [
+      "Python",
+      "Security Tooling",
+      "Reporting"
+    ],
+    "image": "toolkit"
+  },
+  {
+    "title": "DevSecKit",
+    "domain": "DevSecOps Workflows Platform",
+    "summary": "Terminal-first DevSecOps toolkit with repository scanning, orchestration, risk scoring and remediation workflows.",
+    "repo": "https://github.com/imharshitaa/devseckit",
+    "demo": "https://imharshitaa.github.io/DevSecKit/product-page-devseckit/",
+    "stack": [
+      "DevSecOps",
+      "Scanning",
+      "CI/CD"
+    ],
+    "image": "devseckit"
+  },
+  {
+    "title": "pixtar-projects",
+    "domain": "Art, Science and Animation",
+    "summary": "Creative coding playground for generative art, interactive illustrations and animation.",
+    "repo": "https://github.com/imharshitaa/pixtar-projects",
+    "demo": "",
+    "stack": [
+      "Creative Coding",
+      "Animation",
+      "Generative Art"
+    ],
+    "image": "pixtar-projects"
+  },
+  {
     "title": "APIvector",
+    "domain": "API Security",
     "summary": "API security testing toolkit for structured vulnerability discovery and exploit validation.",
     "repo": "https://github.com/imharshitaa/APIvector",
     "demo": "https://imharshitaa.github.io/APIvector/demo/",
@@ -23,11 +89,11 @@
       "API Security",
       "Pentesting"
     ],
-    "image": "apivector-preview.webp"
+    "image": "apivector"
   },
   {
-    "file": "aivector.md",
     "title": "AIvector",
+    "domain": "AI Security",
     "summary": "Security testing framework for automated pentesting of LLMs, AI agents and AI APIs.",
     "repo": "https://github.com/imharshitaa/AIvector",
     "demo": "https://imharshitaa.github.io/AIvector/demo/",
@@ -36,37 +102,11 @@
       "AI Security",
       "LLM Testing"
     ],
-    "image": "aivector-preview.webp"
+    "image": "aivector"
   },
   {
-    "file": "devseckit.md",
-    "title": "DevSecKit",
-    "summary": "DevSecOps security scanner orchestrator for automated multi-category security testing.",
-    "repo": "https://github.com/imharshitaa/DevSecKit",
-    "demo": "",
-    "stack": [
-      "Python",
-      "DevSecOps",
-      "SAST/DAST"
-    ],
-    "image": "devseckit-preview.webp"
-  },
-  {
-    "file": "toolkit.md",
-    "title": "ToolKit",
-    "summary": "Cloud-native cybersecurity tool deployment and orchestration framework.",
-    "repo": "https://github.com/imharshitaa/toolkit",
-    "demo": "",
-    "stack": [
-      "Python",
-      "Docker",
-      "Cloud Security"
-    ],
-    "image": "toolkit-preview.webp"
-  },
-  {
-    "file": "playbox.md",
     "title": "Playbox",
+    "domain": "Security Labs",
     "summary": "Vulnerable lab environment for security testing and attack simulation across multiple domains.",
     "repo": "https://github.com/imharshitaa/playbox",
     "demo": "",
@@ -75,6 +115,6 @@
       "Lab Environment",
       "OWASP"
     ],
-    "image": "playbox-preview.webp"
+    "image": "playbox"
   }
 ]

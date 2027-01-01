@@ -1,1 +1,1 @@
-Drop screenshots here, named as in projects.json (e.g. bugpilot.png).
+Name each image after the project in lowercase: reconx.png, bugpilot.png, intelradar.png, toolkit.png, devseckit.png, pixtar-projects.png (.jpg and .webp also work). Rebuild and it appears on the card.
